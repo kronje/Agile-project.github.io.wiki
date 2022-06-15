@@ -1,1 +1,1 @@
-[WIKI](https://github.com/kronje/Agile-project.github.io.wiki.git)
+[Sprint planning](https://github.com/users/kronje/projects/2)
